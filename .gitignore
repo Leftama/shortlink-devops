@@ -1,0 +1,20 @@
+# Binarios compilados de Go
+shortlink
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Archivos de pruebas y cobertura
+*.test
+*.out
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+
+# Archivos del sistema / editor
+.DS_Store
+.vscode/
+.idea/
